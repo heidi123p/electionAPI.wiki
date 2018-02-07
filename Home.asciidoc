@@ -1,8 +1,17 @@
 * *Jurisdiction* examples: USA Federal, California State, San Francisco County, USA-CA-SF District 5, Canadian Federal Govt - mirror government email convention for abbreviations, linkages but assume same issues & candidates can move around or be in multiple jurisdictions 
 * *Polling Locations* - is this available somewhere else? point there
 * *Candidates*: 'George W. Bush','Al Gore','Ralph Nader','Barack Obama','Mitt Romney' 
-* *PoliticalParties*: Republican, Democrat, 
+* *PoliticalParties*: Republican, Democrat
+* *PoliticalActionGroups*: Sierra Club, ALEC, ActBlue, John Birch Society, League of Women Voters
 * *Policies*: 'California Proposition 8 - 2008', 'Deferred Action for Childhood Arrivals', 'Patriot Act'
- - PolicySponsors
+ - PolicySponsors: 'Barbara Lee', 'Mitch McConnell'
+ - PolicyWriters: 
+ - VoteResults:
+ - VoteDetails - so many details 
+  - Barbara Lee - nay; Mitch McConnell - aye; 
+ - ImplementationAgencies:'San Francisco Police Force', 'US Department of Agriculture'
 * *Issues*: 'Roads & Vehicles', 'Intoxication','Abortion','Justice','War','Religion','Science', 'Immigration'
- 
+* *ImplementationBudget*:
+* *MonetaryRepercussions*:
+* *RelatedMediaSpending*: (can be counted in multiple categories - eg Issue + Candidate + Policy, pros and cons)
+* *RelatedIncidents*: shooting, bombing, protest, lawsuit, 
