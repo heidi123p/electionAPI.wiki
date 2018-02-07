@@ -1,8 +1,8 @@
-Jurisdiction examples: USA Federal, California State, San Francisco County, USA-CA-SF District 5, Canadian Federal Govt - mirror government email convention for abbreviations, linkages but assume same issues & candidates can move around or be in multiple jurisdictions 
-Polling Locations - is this available somewhere else? point there
-Candidates: 'George W. Bush','Al Gore','Ralph Nader','Barack Obama','Mitt Romney' 
-PoliticalParties: Republican, Democrat, 
-Policies: 'California Proposition 8 - 2008', 'Deferred Action for Childhood Arrivals', 'Patriot Act'
+*Jurisdiction* examples: USA Federal, California State, San Francisco County, USA-CA-SF District 5, Canadian Federal Govt - mirror government email convention for abbreviations, linkages but assume same issues & candidates can move around or be in multiple jurisdictions 
+*Polling Locations* - is this available somewhere else? point there
+*Candidates*: 'George W. Bush','Al Gore','Ralph Nader','Barack Obama','Mitt Romney' 
+*PoliticalParties*: Republican, Democrat, 
+*Policies*: 'California Proposition 8 - 2008', 'Deferred Action for Childhood Arrivals', 'Patriot Act'
  - PolicySponsors
-Issues: 'Roads & Vehicles', 'Intoxication','Abortion','Justice','War','Religion','Science', 'Immigration'
+*Issues*: 'Roads & Vehicles', 'Intoxication','Abortion','Justice','War','Religion','Science', 'Immigration'
  
