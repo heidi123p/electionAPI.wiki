@@ -4,5 +4,5 @@
 * *PoliticalParties*: Republican, Democrat, 
 * *Policies*: 'California Proposition 8 - 2008', 'Deferred Action for Childhood Arrivals', 'Patriot Act'
  - PolicySponsors
-**Issues*: 'Roads & Vehicles', 'Intoxication','Abortion','Justice','War','Religion','Science', 'Immigration'
+* *Issues*: 'Roads & Vehicles', 'Intoxication','Abortion','Justice','War','Religion','Science', 'Immigration'
  
